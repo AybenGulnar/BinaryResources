@@ -1,0 +1,33 @@
+# Build output
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# MSBuild / tlog files
+*.tlog
+*.log
+*.recipe
+*.FileListAbsolute.txt
+*.CppClean.log
+
+# Visual Studio
+*.user
+*.aps
+*.suo
+*.sdf
+.vs/
+ipch/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Resource compiler cache
+*.res
